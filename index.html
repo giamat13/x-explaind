@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>x-explaind</title>
+<meta name="description" content="16 הסברים חזותיים וחיים: איך דברים עובדים.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#14151A;--fog:#E4E8EC}
+body{margin:0;background:var(--fog);color:var(--ink);font:17px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;padding:clamp(20px,4vw,56px)}
+header{max-width:1200px;margin:0 auto clamp(28px,5vw,64px)}
+h1{margin:0;font:800 clamp(48px,12vw,150px)/.95 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;letter-spacing:-.03em}
+header p{max-width:34ch;margin:36px 0 0;font-size:19px}
+main{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-flow:dense;gap:14px}
+.card{position:relative;display:flex;align-items:flex-end;min-height:220px;padding:20px;border-radius:22px;background:var(--bg);color:var(--fg);text-decoration:none;overflow:hidden;isolation:isolate;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.card.w2{grid-column:span 2}
+.card:hover,.card:focus-visible{transform:scale(.975)}
+.card:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.t{position:relative;z-index:2;font-weight:700;font-size:clamp(22px,2.4vw,30px);line-height:1.1;transition:color .2s}
+iframe{position:absolute;inset:0;width:333%;height:333%;border:0;transform:scale(.3);transform-origin:0 0;opacity:0;pointer-events:none;z-index:1;transition:opacity .3s;background:#000}
+.card.live iframe{opacity:1}
+.card.live .t{color:#fff;mix-blend-mode:difference}
+@media(max-width:560px){.card.w2{grid-column:auto}.card{min-height:140px}}
+@media(prefers-reduced-motion:reduce){.card,iframe{transition:none}}
+</style></head>
+<body><header><h1>איך דברים עובדים</h1><p>16 הסברים חזותיים. העבר עכבר על כרטיס לתצוגה מקדימה, לחץ כדי להיכנס.</p></header>
+<main>
+<a class="card w2" href="cpu-instruction/" style="--bg:#2B3FFF;--fg:#fff"><iframe data-src="cpu-instruction/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך מעבד מבצע פקודה</span></a>
+<a class="card" href="cpu-vs-gpu/" style="--bg:#C9B8FF;--fg:#14151A"><iframe data-src="cpu-vs-gpu/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">מה GPU עושה אחרת</span></a>
+<a class="card" href="cache/" style="--bg:#A8E6CF;--fg:#14151A"><iframe data-src="cache/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">מטמון, RAM ו-SSD</span></a>
+<a class="card" href="virtual-memory/" style="--bg:#FFE27A;--fg:#14151A"><iframe data-src="virtual-memory/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">זיכרון וירטואלי</span></a>
+<a class="card" href="boot/" style="--bg:#FF8F7A;--fg:#14151A"><iframe data-src="boot/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך המחשב עולה</span></a>
+<a class="card w2" href="keypress/" style="--bg:#14151A;--fg:#fff"><iframe data-src="keypress/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">ממקש למסך</span></a>
+<a class="card" href="file-deletion/" style="--bg:#9FD3FF;--fg:#14151A"><iframe data-src="file-deletion/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">מחיקה בשבעה שלבים</span></a>
+<a class="card" href="network/" style="--bg:#2B3FFF;--fg:#fff"><iframe data-src="network/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">One Message's Journey</span></a>
+<a class="card w2" href="internet/" style="--bg:#C9B8FF;--fg:#14151A"><iframe data-src="internet/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">מה קורה כשפותחים אתר?</span></a>
+<a class="card" href="gps/" style="--bg:#A8E6CF;--fg:#14151A"><iframe data-src="gps/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך הטלפון יודע איפה אתה?</span></a>
+<a class="card" href="noise-cancelling/" style="--bg:#FFE27A;--fg:#14151A"><iframe data-src="noise-cancelling/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך אוזניות מבטלות רעשים?</span></a>
+<a class="card" href="airplane/" style="--bg:#FF8F7A;--fg:#14151A"><iframe data-src="airplane/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך מטוס נשאר באוויר?</span></a>
+<a class="card" href="black-hole/" style="--bg:#14151A;--fg:#fff"><iframe data-src="black-hole/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך חור שחור מעקם אור?</span></a>
+<a class="card w2" href="rainbow/" style="--bg:#9FD3FF;--fg:#14151A"><iframe data-src="rainbow/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">איך נוצרת קשת בענן?</span></a>
+<a class="card" href="seasons/" style="--bg:#2B3FFF;--fg:#fff"><iframe data-src="seasons/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">למה יש עונות בשנה?</span></a>
+<a class="card" href="sky/" style="--bg:#C9B8FF;--fg:#14151A"><iframe data-src="sky/" title="" tabindex="-1" aria-hidden="true"></iframe><span class="t">למה השמיים כחולים והשקיעה אדומה?</span></a>
+</main>
+<script>
+document.querySelectorAll(".card").forEach(function(c){var f=c.querySelector("iframe"),t;
+function on(){t=setTimeout(function(){if(!f.src)f.src=f.dataset.src;c.classList.add("live")},120)}
+function off(){clearTimeout(t);c.classList.remove("live");f.removeAttribute("src")}
+if(matchMedia("(hover:hover)").matches){c.addEventListener("mouseenter",on);c.addEventListener("mouseleave",off);c.addEventListener("focus",on);c.addEventListener("blur",off)}});
+</script></body></html>
